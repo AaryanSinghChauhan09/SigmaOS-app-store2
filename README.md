@@ -1,47 +1,23 @@
-# Component Name
+# App Store
 
-Component description.
+App Store is a SigmaOS component providing a functional domain model for `app-store2` with validated state, deterministic storage, and typed errors.
 
-## Overview
+## Description
 
-This component provides $tool_name compatibility for SigmaOS.
+App Store app store compatibility layer for SigmaOS
 
-## Features
+## Domain model
 
-- Feature 1
-- Feature 2
+- `AppStore` — domain entity
 
-## Usage
+## API
 
-```rust
-use sigmaos_hardware::Hardware;
-
-#[tokio::main]
-async fn main() -> anyhow::Result<()> {
-    let mut hardware = Hardware::new()?;
-    hardware.init().await?;
-    Ok(())
-}
-```
-
-## Building
-
-```bash
-cargo build --release
-```
+- `new()`
 
 ## Testing
 
-```bash
+```sh
 cargo test
 ```
 
-## License
-
-MIT License - see LICENSE file for details
-
-## Inspiration
-
-- $tool_name hardware
-- hardware management
-- package management
+Tests are deterministic, isolated, and self-validating.

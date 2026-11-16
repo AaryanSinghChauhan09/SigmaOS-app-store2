@@ -1,0 +1,29 @@
+[package]
+name = "SigmaOS-app-store2"
+version = "0.1.0"
+edition = "2021"
+description = "App Store app store compatibility layer for SigmaOS"
+license = "MIT"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-app-store2"
+
+[dependencies]
+anyhow = "1.0"
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+log = "0.4"
+env_logger = "0.11"
+
+[lib]
+name = "app_store2"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-app-store2"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

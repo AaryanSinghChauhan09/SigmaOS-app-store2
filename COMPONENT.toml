@@ -3,7 +3,7 @@ name = "SigmaOS-app-store2"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "app-store2 component"
+description = "App Store app store compatibility layer for SigmaOS"
 upstream = []
 
 [contract]

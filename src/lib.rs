@@ -7,17 +7,17 @@
 
 pub mod app;
 pub mod category;
-pub mod search;
+pub mod config;
 pub mod install;
 pub mod review;
-pub mod config;
+pub mod search;
 
 pub use app::*;
-puse category::*;
-puse search::*;
-puse install::*;
-puse review::*;
-puse config::*;
+pub use category::*;
+pub use config::*;
+pub use install::*;
+pub use review::*;
+pub use search::*;
 
 /// App store compatibility layer
 pub struct AppStore {

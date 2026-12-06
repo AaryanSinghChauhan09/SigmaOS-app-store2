@@ -6,14 +6,14 @@ use std::path::Path;
 
 /// Application configuration
 #[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct App_StoreConfig {
+pub struct AppStoreConfig {
     pub config_dir: String,
     pub data_dir: String,
     pub cache_dir: String,
     pub log_dir: String,
 }
 
-impl Default for App_StoreConfig {
+impl Default for AppStoreConfig {
     fn default() -> Self {
         Self {
             config_dir: "/etc/sigmaos".to_string(),
@@ -24,7 +24,7 @@ impl Default for App_StoreConfig {
     }
 }
 
-impl App_StoreConfig {
+impl AppStoreConfig {
     /// Load default configuration
     pub fn load_default() -> Result<Self> {
         Ok(Self::default())
@@ -34,7 +34,7 @@ impl App_StoreConfig {
     pub fn load_from_file(path: &str) -> Result<Self> {
         if Path::new(path).exists() {
             let content = std::fs::read_to_string(path)?;
-            let config: App_StoreConfig = serde_json::from_str(&content)?;
+            let config: AppStoreConfig = serde_json::from_str(&content)?;
             Ok(config)
         } else {
             Ok(Self::default())

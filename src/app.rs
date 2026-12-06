@@ -18,6 +18,7 @@ pub struct AppEntry {
 
 /// Manages the local app catalog persisted as JSON.
 pub struct AppManager {
+    #[allow(dead_code)]
     config: AppStoreConfig,
     apps: Vec<AppEntry>,
     catalog_path: PathBuf,

@@ -49,7 +49,7 @@ impl SearchManager {
                 (score > 0).then_some(SearchHit { app: a, score })
             })
             .collect();
-        hits.sort_by(|x, y| y.score.cmp(&x.score));
+        hits.sort_by_key(|h| std::cmp::Reverse(h.score));
         hits
     }
 }

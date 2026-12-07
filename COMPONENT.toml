@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-app-store2"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "App Store app store compatibility layer for SigmaOS"
 upstream = []

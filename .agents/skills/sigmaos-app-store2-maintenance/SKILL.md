@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-store2-maintenance
-description: Maintain SigmaOS-app-store2 (system): App Store app store compatibility layer for SigmaOS
+description: "Maintain SigmaOS-app-store2 (system): App Store app store compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-app-store2 Maintenance & Parity Skill

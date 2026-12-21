@@ -4,7 +4,7 @@ App Store app store compatibility layer for SigmaOS
 
 ## Overview
 
-`SigmaOS-app-store2` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-app-store2` — App Store app store compatibility layer for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

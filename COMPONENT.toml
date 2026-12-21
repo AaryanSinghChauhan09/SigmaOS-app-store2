@@ -7,7 +7,7 @@ description = "App Store app store compatibility layer for SigmaOS"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-app-store2"]
 depends_on = []
 
 [maturity]

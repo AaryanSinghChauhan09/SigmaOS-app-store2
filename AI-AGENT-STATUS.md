@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 9 source file(s), ~976 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
+- **Last commit:** docs: correct consolidation suite status in STATUS.md (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status

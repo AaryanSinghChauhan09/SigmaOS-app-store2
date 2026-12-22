@@ -6,7 +6,7 @@ App Store app store compatibility layer for SigmaOS
 
 SigmaOS-app-store2 is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-app-store2`
 
 **Depends on:** (none)
 
